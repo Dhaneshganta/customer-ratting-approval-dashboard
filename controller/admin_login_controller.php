@@ -20,7 +20,7 @@ class admin_login_controller {
   header("Location: ../admin.php");
   exit();
 } else {
-      $_SESSION['msg'] = "Invalid Credentials.";
+      $_SESSION['msg'] = "Invalid Credentials Detailes.";
   header("Location: ../admin_login.php");
 
 }
